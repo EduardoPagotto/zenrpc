@@ -6,7 +6,8 @@ Update on 20251114
 '''
 
 import logging
-from sjsonrpc.asy import ProxyObject, ConnectionRemote
+from sjsonrpc.asy import ProxyObject
+from zenrpc.asy import ConnectionRemote
 
 class RPC_Client(object):
     def __init__(self, addr) -> None:

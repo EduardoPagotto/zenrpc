@@ -14,7 +14,7 @@ import os
 import sys
 sys.path.append(os.path.join(os.getcwd(), '.'))
 
-from sjsonrpc.asy import RPC_Client
+from zenrpc.asy import RPC_Client
 
 URL = 'unix:///tmp/teste0.sock'
 
