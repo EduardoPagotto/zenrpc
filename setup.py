@@ -33,7 +33,6 @@ setup(
     include_package_data=True,
     license=read('LICENSE'),
     classifiers=[
-        "Development Status :: 4 - Beta",
         "Intended Audience :: Developers",
         "Topic :: File Formats :: JSON",
         "Topic :: Software Development :: Libraries",
@@ -42,4 +41,6 @@ setup(
     ],
     install_requires=['setuptools',
                       'typing_extensions',
-                      'wheel'])
+                      'wheel',
+                      'zencomm',
+                      'sjsonrpc'])
