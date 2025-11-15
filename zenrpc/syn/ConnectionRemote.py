@@ -1,7 +1,6 @@
-#!/usr/bin/env python3
 '''
 Created on 20251114
-Update on 20251114
+Update on 20251115
 @author: Eduardo Pagotto
 '''
 

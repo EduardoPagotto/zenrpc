@@ -28,7 +28,7 @@ def do_test(msg: str, client : RPC_Client):
     for c in range(3):
         val = client.call().teste(f"{msg}---{c}......")
         logger.info(f"response {c}: {val}")
-        time.sleep(1)
+        time.sleep(5)
 
     logger.info("client stop.")
 

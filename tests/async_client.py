@@ -28,7 +28,7 @@ async def do_test(msg: str, client : RPC_Client):
     for c in range(3):
         val = await client.call().teste(f"{msg}---{c}......")
         logger.info(f"response {c}: {val}")
-        await asyncio.sleep(1)
+        await asyncio.sleep(5)
 
     logger.info("client stop.")
 
